@@ -15,7 +15,7 @@ For "how much" and "how long", `get_framework` has the ranges. They are for a co
 
 ## Check the work
 
-1. Call `get_checklist`. For one topic, use `search_items` or a `section`.
+1. Call `get_checklist`. For one topic, use `search_items` or a `section`. Read the `notes` of a section first: they say when an item does not apply.
 2. For each item, look for evidence and give it one state:
    - done: the repository or a document shows it. Name the file and the line.
    - partly: some of it is there. Say what is missing.
