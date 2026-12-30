@@ -1,0 +1,34 @@
+{
+  "name": "comply-wiki",
+  "displayName": "comply.wiki",
+  "version": "1.0.0",
+  "description": "Check a repository against SOC 2, ISO 27001, GDPR, HIPAA, PCI DSS and seven more compliance frameworks. Your agent gets each checklist with its clauses, costs and dates from comply.wiki. Free, no key.",
+  "author": {
+    "name": "comply.wiki",
+    "email": "corrections@comply.wiki",
+    "url": "https://comply.wiki"
+  },
+  "homepage": "https://comply.wiki/integrations/mcp",
+  "repository": "https://github.com/loruorg/comply-wiki-agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "compliance",
+    "soc2",
+    "iso27001",
+    "gdpr",
+    "hipaa",
+    "pci-dss",
+    "ccpa",
+    "dora",
+    "eu-ai-act",
+    "fedramp",
+    "security",
+    "checklist",
+    "mcp"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://comply.wiki/integrations/mcp",
+  "privacyPolicyUrl": "https://comply.wiki/privacy",
+  "termsOfServiceUrl": "https://comply.wiki/terms",
+  "supportUrl": "https://github.com/loruorg/comply-wiki-agent-plugin/issues"
+}

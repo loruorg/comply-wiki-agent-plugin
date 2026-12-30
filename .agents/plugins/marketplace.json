@@ -1,0 +1,20 @@
+{
+  "name": "comply-wiki",
+  "interface": {
+    "displayName": "comply.wiki"
+  },
+  "plugins": [
+    {
+      "name": "comply-wiki",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Security"
+    }
+  ]
+}

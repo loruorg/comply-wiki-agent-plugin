@@ -1,0 +1,16 @@
+{
+  "name": "comply-wiki",
+  "owner": {
+    "name": "comply.wiki",
+    "email": "corrections@comply.wiki",
+    "url": "https://comply.wiki"
+  },
+  "description": "The comply.wiki plugin: compliance checklists for AI agents.",
+  "plugins": [
+    {
+      "name": "comply-wiki",
+      "source": "./claude",
+      "category": "security"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "comply-wiki": {
+      "type": "http",
+      "url": "https://comply.wiki/mcp"
+    }
+  }
+}

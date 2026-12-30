@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "wiki.comply/checklists",
+  "title": "comply.wiki",
+  "description": "SOC 2, ISO 27001, GDPR, HIPAA and PCI DSS checklists with clauses, costs and dates. Free, no key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://comply.wiki/integrations/mcp",
+  "repository": {
+    "url": "https://github.com/loruorg/comply-wiki-agent-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://comply.wiki/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://comply.wiki/mcp"
+    }
+  ]
+}

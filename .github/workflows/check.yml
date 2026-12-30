@@ -1,0 +1,23 @@
+name: Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      # The Claude directory takes a folder without files of other tools, so the skill is there twice.
+      - run: diff -r skills claude/skills
+      - name: One version and one server address
+        run: |
+          jq -r '.version' plugin.json gemini-extension.json server.json claude/.claude-plugin/plugin.json | sort -u | tee /tmp/versions
+          jq -r '.mcpServers[].url' mcp.json gemini-extension.json claude/.mcp.json | sort -u | tee /tmp/urls
+          test "$(wc -l < /tmp/versions)" -eq 1 && test "$(wc -l < /tmp/urls)" -eq 1
+      - name: The server answers
+        run: |
+          curl -sf https://comply.wiki/mcp -H 'content-type: application/json' -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | jq -e '.result.tools | length > 0'
