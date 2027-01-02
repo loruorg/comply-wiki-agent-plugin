@@ -9,9 +9,11 @@ The facts come from the comply-wiki MCP server (`https://comply.wiki/mcp`, no ke
 
 ## Find the framework
 
-If the user names one, go on. If not, call `find_frameworks` with the statements that are true for the company. Read what the repository says first (countries, payments, health data, customers), then ask the user only for the statements that you cannot see. When several apply, call `shared_controls` with all of them and start with the controls that serve most.
+If the user names one, go on. If not, call `find_frameworks` with the statements that are true for the company. Read what the repository says first (countries, payments, health data, customers), then ask the user only for the statements that you cannot see. The answer names the statements that you did not send: ask about those that matter. When several apply, call `shared_controls` with all of them and start with the controls that serve most. When some are in place, name them under `have` to see what is left of another one.
 
-For "how much" and "how long", `get_framework` has the ranges. They are for a company of about twenty people.
+For "how much" and "how long", `list_frameworks` compares all of them and `get_framework` has the details of one. The ranges are for a company of about twenty people.
+
+When the user needs a record to keep, such as a risk register, a vendor assessment or records of processing, `get_template` has the columns, example rows and an Excel file.
 
 ## Check the work
 
@@ -34,8 +36,8 @@ Where to look: infrastructure code and cloud configuration for encryption, netwo
 
 ## After an incident
 
-Call `get_checklist` with `kind: "incident"` for each framework that applies. Give the clocks first (for example hours to notify a regulator) and from when they run. Tell the user to call their lawyer now.
+Call `get_breach_deadlines` with the frameworks that apply and the time the incident was found. Give these first: who to tell, by when, and what starts each clock. Keep only the rows whose condition is true, and ask when you cannot tell. Then `get_checklist` with `kind: "incident"` has the steps. Tell the user to call their lawyer now.
 
 ## Limits
 
-This is a reference, not legal advice. Never write that a company is compliant, certified or ready to pass. Only an auditor, an assessor or a regulator decides that. Send the server only framework names, search words and statement ids, never code, names or customer data.
+This is a reference, not legal advice. Never write that a company is compliant, certified or ready to pass. Only an auditor, an assessor or a regulator decides that. Send the server only framework names, search words, statement ids and the time of an incident, never code, names or customer data.

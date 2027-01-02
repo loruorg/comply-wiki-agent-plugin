@@ -42,11 +42,13 @@ Add the MCP server by its address. [The setup page](https://comply.wiki/integrat
 | Tool | What it gives |
 | --- | --- |
 | `find_frameworks` | The frameworks that apply, from facts about the company |
-| `list_frameworks` | Every framework with the condition that says when it applies |
-| `get_framework` | Cost, time, dates, scope and primary sources of one framework |
+| `list_frameworks` | Every framework side by side: when it applies, cost, time, issuer and renewal |
+| `get_framework` | Scope, exemptions, cost, time, dates and primary sources of one framework |
 | `get_checklist` | The checklist of one framework, or its steps for an incident |
 | `search_items` | Items about a topic or a clause, in every checklist |
-| `shared_controls` | Controls that several frameworks share, with the clause of each |
+| `shared_controls` | Controls that several frameworks share, and what a framework you have leaves open of another |
+| `get_breach_deadlines` | Who to tell after a breach and by when, with the due times when you give the start |
+| `get_template` | A record to fill in as Excel or CSV: risk register, vendor assessment, access review, ROPA, breach table, offboarding, AI inventory |
 | `upcoming_dates` | Coming dates, soonest first |
 
 ## What it sends
