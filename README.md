@@ -41,7 +41,7 @@ Add the MCP server by its address. [The setup page](https://comply.wiki/integrat
 
 | Tool | What it gives |
 | --- | --- |
-| `find_frameworks` | The frameworks that apply, from facts about the company |
+| `find_frameworks` | The frameworks that apply, from facts about the company, and the first steps |
 | `list_frameworks` | Every framework side by side: when it applies, cost, time, issuer and renewal |
 | `get_framework` | Scope, exemptions, cost, time, dates and primary sources of one framework |
 | `get_checklist` | The checklist of one framework, or its steps for an incident |
